@@ -1,0 +1,221 @@
+{
+  "totals": {
+    "recovered": 197,
+    "single_source_count": 159,
+    "not_three_sources": 154,
+    "single_source_task": 6
+  },
+  "submission_nodes": {
+    "recovered": 15,
+    "single_source_task": 3,
+    "single_source_count": 11,
+    "not_three_sources": 13
+  },
+  "examples": [
+    {
+      "date": "2025-05-10",
+      "batch": "AIR-9D6E262963D302",
+      "platform": "RC-135V/W电子侦察机",
+      "count": 2,
+      "original_reasons": [
+        "insufficient_support:task"
+      ],
+      "field_support": {
+        "country": [
+          "open",
+          "opinion",
+          "radar"
+        ],
+        "platform": [
+          "open",
+          "opinion",
+          "radar"
+        ],
+        "task": [
+          "radar"
+        ],
+        "count": [
+          "open",
+          "radar"
+        ],
+        "direction": [
+          "open",
+          "opinion",
+          "radar"
+        ]
+      },
+      "strict_check": {
+        "valid": false,
+        "errors": [
+          "unsupported:task"
+        ],
+        "formal_consistency_only": true,
+        "heuristic_quarantine_present": false
+      }
+    },
+    {
+      "date": "2025-05-10",
+      "batch": "SHIP-30A046A0E6AFD2",
+      "platform": "柯林斯级常规潜艇",
+      "count": 1,
+      "original_reasons": [
+        "insufficient_support:count",
+        "missing_source"
+      ],
+      "field_support": {
+        "country": [
+          "opinion",
+          "radar"
+        ],
+        "platform": [
+          "opinion",
+          "radar"
+        ],
+        "task": [
+          "opinion",
+          "radar"
+        ],
+        "count": [
+          "radar"
+        ],
+        "direction": [
+          "opinion",
+          "radar"
+        ]
+      },
+      "strict_check": {
+        "valid": false,
+        "errors": [
+          "missing source class",
+          "unsupported:count"
+        ],
+        "formal_consistency_only": true,
+        "heuristic_quarantine_present": false
+      }
+    },
+    {
+      "date": "2025-05-18",
+      "batch": "AIR-95E885ABD4C78A",
+      "platform": "A330多用途加油运输机",
+      "count": 1,
+      "original_reasons": [
+        "insufficient_support:task"
+      ],
+      "field_support": {
+        "country": [
+          "open",
+          "opinion",
+          "radar"
+        ],
+        "platform": [
+          "open",
+          "opinion",
+          "radar"
+        ],
+        "task": [
+          "radar"
+        ],
+        "count": [
+          "opinion",
+          "radar"
+        ],
+        "direction": [
+          "open",
+          "opinion",
+          "radar"
+        ]
+      },
+      "strict_check": {
+        "valid": false,
+        "errors": [
+          "unsupported:task"
+        ],
+        "formal_consistency_only": true,
+        "heuristic_quarantine_present": false
+      }
+    },
+    {
+      "date": "2025-05-18",
+      "batch": "SHIP-5F1EE3F233B19C",
+      "platform": "提康德罗加级导弹巡洋舰",
+      "count": 1,
+      "original_reasons": [
+        "insufficient_support:count",
+        "missing_source"
+      ],
+      "field_support": {
+        "country": [
+          "open",
+          "radar"
+        ],
+        "platform": [
+          "open",
+          "radar"
+        ],
+        "task": [
+          "open",
+          "radar"
+        ],
+        "count": [
+          "radar"
+        ],
+        "direction": [
+          "open",
+          "radar"
+        ]
+      },
+      "strict_check": {
+        "valid": false,
+        "errors": [
+          "missing source class",
+          "unsupported:count"
+        ],
+        "formal_consistency_only": true,
+        "heuristic_quarantine_present": false
+      }
+    },
+    {
+      "date": "2025-05-18",
+      "batch": "SHIP-4A19EA6EBB6E9E",
+      "platform": "刘易斯与克拉克级综合补给舰",
+      "count": 1,
+      "original_reasons": [
+        "insufficient_support:count",
+        "missing_source"
+      ],
+      "field_support": {
+        "country": [
+          "open",
+          "radar"
+        ],
+        "platform": [
+          "open",
+          "radar"
+        ],
+        "task": [
+          "open",
+          "radar"
+        ],
+        "count": [
+          "radar"
+        ],
+        "direction": [
+          "open",
+          "radar"
+        ]
+      },
+      "strict_check": {
+        "valid": false,
+        "errors": [
+          "missing source class",
+          "unsupported:count"
+        ],
+        "formal_consistency_only": true,
+        "heuristic_quarantine_present": false
+      }
+    }
+  ],
+  "v4_score": 74.4809,
+  "v5b_score": 75.5027,
+  "unobserved_per_item_judge_errors": true
+}

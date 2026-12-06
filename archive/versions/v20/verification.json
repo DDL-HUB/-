@@ -1,0 +1,72 @@
+{
+  "version": "V20_V11_base_with_verified_analysis",
+  "base": "E:\\RIVER\\V11_三源核验终验版.zip",
+  "base_sha256": "c35d5eff8214a4f51c5439ae6387d61ca0b7b0d054a6a1ba6e2662e799d9a5de",
+  "package": "E:\\华容道和数独\\提交结果\\V20_V11融合最终提交版.zip",
+  "sha256": "3a8cdfa194fd4cb3075821b67612e323c265ea853cdb06252b3d1a6d5a19d30f",
+  "bytes": 9435054,
+  "files": 48,
+  "unchanged_png": 32,
+  "notes_corrected": 212,
+  "unchanged_non_note_cells_checked": 2841,
+  "nodes": [
+    {
+      "node": "2025.5.10",
+      "stages": 3,
+      "non_analysis_docx_unchanged": true,
+      "xlsx_only_notes_changed": true,
+      "fleet_context_notes": 0
+    },
+    {
+      "node": "2025.5.18",
+      "stages": 3,
+      "non_analysis_docx_unchanged": true,
+      "xlsx_only_notes_changed": true,
+      "fleet_context_notes": 3
+    },
+    {
+      "node": "2025.5.30",
+      "stages": 3,
+      "non_analysis_docx_unchanged": true,
+      "xlsx_only_notes_changed": true,
+      "fleet_context_notes": 0
+    },
+    {
+      "node": "2025.6.9",
+      "stages": 3,
+      "non_analysis_docx_unchanged": true,
+      "xlsx_only_notes_changed": true,
+      "fleet_context_notes": 1
+    },
+    {
+      "node": "2025.6.17",
+      "stages": 3,
+      "non_analysis_docx_unchanged": true,
+      "xlsx_only_notes_changed": true,
+      "fleet_context_notes": 4
+    },
+    {
+      "node": "2025.6.29",
+      "stages": 3,
+      "non_analysis_docx_unchanged": true,
+      "xlsx_only_notes_changed": true,
+      "fleet_context_notes": 1
+    },
+    {
+      "node": "2025.7.9",
+      "stages": 3,
+      "non_analysis_docx_unchanged": true,
+      "xlsx_only_notes_changed": true,
+      "fleet_context_notes": 0
+    },
+    {
+      "node": "2025.7.17",
+      "stages": 2,
+      "non_analysis_docx_unchanged": true,
+      "xlsx_only_notes_changed": true,
+      "fleet_context_notes": 3
+    }
+  ],
+  "official_score": null,
+  "analysis_source": "V19 reviewed, complete background and substantive phase analysis"
+}

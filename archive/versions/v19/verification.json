@@ -1,0 +1,444 @@
+{
+  "version": "V19_V10_facts_substantive_analysis",
+  "processed_days": 80,
+  "events": 2159,
+  "mainline_eligible_events": 1974,
+  "nodes": [
+    {
+      "date": "2025-05-10",
+      "event_rows": 23,
+      "node_fields_compared": 207,
+      "mismatches": [],
+      "mainline": "日本P-1反潜巡逻机",
+      "evidence_dates": 4,
+      "stages": 3,
+      "analysis_paragraphs": 15,
+      "analysis_characters": 2505,
+      "protected_docx_digest": "0de3ee415b54b894e7e5fbba64fe956bb01a41d0bebe9ebe721ecc62dacb8ff9",
+      "docx_non_analysis_unchanged": true
+    },
+    {
+      "date": "2025-05-18",
+      "event_rows": 32,
+      "node_fields_compared": 288,
+      "mismatches": [],
+      "mainline": "台湾P-3C反潜巡逻机",
+      "evidence_dates": 4,
+      "stages": 3,
+      "analysis_paragraphs": 16,
+      "analysis_characters": 2462,
+      "protected_docx_digest": "9f937ecc8a432cafb14376012c7ba9de85309f25057564bc859d8d5e62701657",
+      "docx_non_analysis_unchanged": true
+    },
+    {
+      "date": "2025-05-30",
+      "event_rows": 27,
+      "node_fields_compared": 243,
+      "mismatches": [],
+      "mainline": "德国法兰克福号综合补给舰",
+      "evidence_dates": 3,
+      "stages": 3,
+      "analysis_paragraphs": 16,
+      "analysis_characters": 2540,
+      "protected_docx_digest": "ffd2eab7513907cc2ebb1f5aa75fc35fc0cf358c93a594bf143686dac7fb9a74",
+      "docx_non_analysis_unchanged": true
+    },
+    {
+      "date": "2025-06-09",
+      "event_rows": 25,
+      "node_fields_compared": 225,
+      "mismatches": [],
+      "mainline": "印度卡尔瓦里级常规潜艇",
+      "evidence_dates": 3,
+      "stages": 3,
+      "analysis_paragraphs": 16,
+      "analysis_characters": 2941,
+      "protected_docx_digest": "de0f80b0e4e55bf974e72495b56791c787e87f9ad6730a4472e91a626f4edb93",
+      "docx_non_analysis_unchanged": true
+    },
+    {
+      "date": "2025-06-17",
+      "event_rows": 29,
+      "node_fields_compared": 261,
+      "mismatches": [],
+      "mainline": "德国“台风”多用途战斗机",
+      "evidence_dates": 3,
+      "stages": 3,
+      "analysis_paragraphs": 16,
+      "analysis_characters": 3481,
+      "protected_docx_digest": "fe358aa9ad171dbccd863030d805d671f8241aa87e4b3f6fdb84db8770a19ee1",
+      "docx_non_analysis_unchanged": true
+    },
+    {
+      "date": "2025-06-29",
+      "event_rows": 25,
+      "node_fields_compared": 225,
+      "mismatches": [],
+      "mainline": "俄罗斯基洛级常规潜艇",
+      "evidence_dates": 3,
+      "stages": 3,
+      "analysis_paragraphs": 16,
+      "analysis_characters": 2952,
+      "protected_docx_digest": "a26274d516f3dd3bb0aac3add2163996f59798a28ce9445bed122cadf113aaee",
+      "docx_non_analysis_unchanged": true
+    },
+    {
+      "date": "2025-07-09",
+      "event_rows": 24,
+      "node_fields_compared": 216,
+      "mismatches": [],
+      "mainline": "日本P-1反潜巡逻机",
+      "evidence_dates": 5,
+      "stages": 3,
+      "analysis_paragraphs": 16,
+      "analysis_characters": 2915,
+      "protected_docx_digest": "f5d8fd9795baecfebf634e202c0003de94d319c43f8bc95dd8a27fd01733dc5b",
+      "docx_non_analysis_unchanged": true
+    },
+    {
+      "date": "2025-07-17",
+      "event_rows": 27,
+      "node_fields_compared": 243,
+      "mismatches": [],
+      "mainline": "美国B-52H战略轰炸机",
+      "evidence_dates": 4,
+      "stages": 2,
+      "analysis_paragraphs": 15,
+      "analysis_characters": 2436,
+      "protected_docx_digest": "ebad2307b209fc917695bdd9a9d770ee08de1c3aedc0eeb1943a8731bddfdfd6",
+      "docx_non_analysis_unchanged": true
+    }
+  ],
+  "unchanged_files": 40,
+  "modified_docx_files": 8,
+  "node_core_fields_compared": 1908,
+  "node_core_field_mismatches": 0,
+  "files": [
+    {
+      "file": "2025.5.10/2025.5.10日报.docx",
+      "original_sha256": "f8ad656345a23824af82194b72c160a6289dcb4fa4dd61fc8fbcec3d1e562585",
+      "final_sha256": "71626daa5a232dabfaf9cc2398c4bb6edc9a1ae3f07e2eb9d1d18ec6ce9abef3",
+      "unchanged": false
+    },
+    {
+      "file": "2025.5.10/2025.5.10机舰活动明细.xlsx",
+      "original_sha256": "2c083a31a9e9530ba7239ba76a5dd74e804ac645d157fc6ae646fb2c6daeb5d6",
+      "final_sha256": "2c083a31a9e9530ba7239ba76a5dd74e804ac645d157fc6ae646fb2c6daeb5d6",
+      "unchanged": true
+    },
+    {
+      "file": "2025.5.10/附件图表/01_舰机侦巡数量曲线图.png",
+      "original_sha256": "6cb3bef0ee5ce17d0c4af48ed82e14d6e2072370277f93a00cb136c8d0505e9d",
+      "final_sha256": "6cb3bef0ee5ce17d0c4af48ed82e14d6e2072370277f93a00cb136c8d0505e9d",
+      "unchanged": true
+    },
+    {
+      "file": "2025.5.10/附件图表/02_中国主要机舰活动示意图.png",
+      "original_sha256": "9894101b2c883f534a2f464adada845cc97537f020568ab81c31f5bbe0b1333c",
+      "final_sha256": "9894101b2c883f534a2f464adada845cc97537f020568ab81c31f5bbe0b1333c",
+      "unchanged": true
+    },
+    {
+      "file": "2025.5.10/附件图表/03_美国主要机舰活动示意图.png",
+      "original_sha256": "864721fad594d6f2fa3c213bc8112c6469c1a6754373999631ffe898b8b5687a",
+      "final_sha256": "864721fad594d6f2fa3c213bc8112c6469c1a6754373999631ffe898b8b5687a",
+      "unchanged": true
+    },
+    {
+      "file": "2025.5.10/附件图表/04_其他国家主要机舰活动示意图.png",
+      "original_sha256": "7bff27fc43dfa0f36757147ae8773e7fe643a84940bd68620c2f934a5a7b374d",
+      "final_sha256": "7bff27fc43dfa0f36757147ae8773e7fe643a84940bd68620c2f934a5a7b374d",
+      "unchanged": true
+    },
+    {
+      "file": "2025.5.18/2025.5.18日报.docx",
+      "original_sha256": "be67cbf4e6421db798f4dc525048050b13a0bfbde28975fae9f5335440b68e6d",
+      "final_sha256": "20874f0bba4203726f472968a46ed77f1bcb4f45d1cf86d4c995b2b4a4c31533",
+      "unchanged": false
+    },
+    {
+      "file": "2025.5.18/2025.5.18机舰活动明细.xlsx",
+      "original_sha256": "0c0a120039871bad25dd9c9581b705fdc9aef5c5bbfb20655990a9c265a1ec55",
+      "final_sha256": "0c0a120039871bad25dd9c9581b705fdc9aef5c5bbfb20655990a9c265a1ec55",
+      "unchanged": true
+    },
+    {
+      "file": "2025.5.18/附件图表/01_舰机侦巡数量曲线图.png",
+      "original_sha256": "86d8e4e0dc01a1365ca9a27a3f2c1579b9c41873c7500ca4d380e072815dc767",
+      "final_sha256": "86d8e4e0dc01a1365ca9a27a3f2c1579b9c41873c7500ca4d380e072815dc767",
+      "unchanged": true
+    },
+    {
+      "file": "2025.5.18/附件图表/02_中国主要机舰活动示意图.png",
+      "original_sha256": "5b9c64afd8d37481f8ab5817d5cd83c8f4e89934707a816bd789efee189c812b",
+      "final_sha256": "5b9c64afd8d37481f8ab5817d5cd83c8f4e89934707a816bd789efee189c812b",
+      "unchanged": true
+    },
+    {
+      "file": "2025.5.18/附件图表/03_美国主要机舰活动示意图.png",
+      "original_sha256": "aa05bccfc57adc0d00e7c4f0efc1689c06f59c20fc1ae8b21cdfae72e8c1a2d3",
+      "final_sha256": "aa05bccfc57adc0d00e7c4f0efc1689c06f59c20fc1ae8b21cdfae72e8c1a2d3",
+      "unchanged": true
+    },
+    {
+      "file": "2025.5.18/附件图表/04_其他国家主要机舰活动示意图.png",
+      "original_sha256": "0901d057ff561b36a0757e69ada8aed6ff31348a4c72f6039aa1214d827e545a",
+      "final_sha256": "0901d057ff561b36a0757e69ada8aed6ff31348a4c72f6039aa1214d827e545a",
+      "unchanged": true
+    },
+    {
+      "file": "2025.5.30/2025.5.30日报.docx",
+      "original_sha256": "b7cd7d9c7ebcb8363eef1119c6f830799da6cc4c4b6abcd8b439c2bf302fb63c",
+      "final_sha256": "28fc183b032881ece27f8e766b73b861846a99bc6fd36bfe0f45cfa109d064f8",
+      "unchanged": false
+    },
+    {
+      "file": "2025.5.30/2025.5.30机舰活动明细.xlsx",
+      "original_sha256": "0c8989f1010ca0fccce316f7c6eef4ac74e8f61fd64ed6c24ae61007e6118db2",
+      "final_sha256": "0c8989f1010ca0fccce316f7c6eef4ac74e8f61fd64ed6c24ae61007e6118db2",
+      "unchanged": true
+    },
+    {
+      "file": "2025.5.30/附件图表/01_舰机侦巡数量曲线图.png",
+      "original_sha256": "49153030dedda2da2a886af6bafc5c3d84fb4bcc19c64e9d5bf083d47622bd91",
+      "final_sha256": "49153030dedda2da2a886af6bafc5c3d84fb4bcc19c64e9d5bf083d47622bd91",
+      "unchanged": true
+    },
+    {
+      "file": "2025.5.30/附件图表/02_中国主要机舰活动示意图.png",
+      "original_sha256": "f79aea34a38c4383a59296919fd2075230122a9fd473f4a891245529f96ea5f6",
+      "final_sha256": "f79aea34a38c4383a59296919fd2075230122a9fd473f4a891245529f96ea5f6",
+      "unchanged": true
+    },
+    {
+      "file": "2025.5.30/附件图表/03_美国主要机舰活动示意图.png",
+      "original_sha256": "c48f0acdf840ca12af05e94d0e279ced9efc3871745898284da5c4a505865de2",
+      "final_sha256": "c48f0acdf840ca12af05e94d0e279ced9efc3871745898284da5c4a505865de2",
+      "unchanged": true
+    },
+    {
+      "file": "2025.5.30/附件图表/04_其他国家主要机舰活动示意图.png",
+      "original_sha256": "38a266c0700e20c13e1930b469b4eb1a86788b33577b3793164b19c23c518317",
+      "final_sha256": "38a266c0700e20c13e1930b469b4eb1a86788b33577b3793164b19c23c518317",
+      "unchanged": true
+    },
+    {
+      "file": "2025.6.17/2025.6.17日报.docx",
+      "original_sha256": "68749d92b3ed50016574be0bc48a9985baa977da254f5745f4b52e5375cbe354",
+      "final_sha256": "e92f62ebd3f6ba9a88c5356b0a64cb8ab540088462a95e6f68cf801c709a6b25",
+      "unchanged": false
+    },
+    {
+      "file": "2025.6.17/2025.6.17机舰活动明细.xlsx",
+      "original_sha256": "41624ac460e863fe3ba95434e554b8095c85c674a10554696d0da3041a12da2c",
+      "final_sha256": "41624ac460e863fe3ba95434e554b8095c85c674a10554696d0da3041a12da2c",
+      "unchanged": true
+    },
+    {
+      "file": "2025.6.17/附件图表/01_舰机侦巡数量曲线图.png",
+      "original_sha256": "131742d33ee6150d3d886803720530833a45da77423384bc2af5f4594177d851",
+      "final_sha256": "131742d33ee6150d3d886803720530833a45da77423384bc2af5f4594177d851",
+      "unchanged": true
+    },
+    {
+      "file": "2025.6.17/附件图表/02_中国主要机舰活动示意图.png",
+      "original_sha256": "e842c780bd0a97dbf8bfe3662144aaf3ae1c11fdc5c05d40550e46f250bfba8d",
+      "final_sha256": "e842c780bd0a97dbf8bfe3662144aaf3ae1c11fdc5c05d40550e46f250bfba8d",
+      "unchanged": true
+    },
+    {
+      "file": "2025.6.17/附件图表/03_美国主要机舰活动示意图.png",
+      "original_sha256": "9632284103fd1b4e1c9e97fb88c8a1c3431c0e6b403e7eacb31dfaa0e4aee29c",
+      "final_sha256": "9632284103fd1b4e1c9e97fb88c8a1c3431c0e6b403e7eacb31dfaa0e4aee29c",
+      "unchanged": true
+    },
+    {
+      "file": "2025.6.17/附件图表/04_其他国家主要机舰活动示意图.png",
+      "original_sha256": "74d5207ced4dde51ff307c07606fb4468b86fc2b1b99a27cc84cfd2c93ccad1c",
+      "final_sha256": "74d5207ced4dde51ff307c07606fb4468b86fc2b1b99a27cc84cfd2c93ccad1c",
+      "unchanged": true
+    },
+    {
+      "file": "2025.6.29/2025.6.29日报.docx",
+      "original_sha256": "24149f562582343a85d0cb617af0b232d0b2d5e47c2050a558c6a1d6a3808d4e",
+      "final_sha256": "ea9d4f5235cbe1455a78440756fd8666e488e04dab44f76e85b56690ac1739bb",
+      "unchanged": false
+    },
+    {
+      "file": "2025.6.29/2025.6.29机舰活动明细.xlsx",
+      "original_sha256": "95661adde62b306c738d7750b0cea52794d65d297f1536dfd061cff677030f2b",
+      "final_sha256": "95661adde62b306c738d7750b0cea52794d65d297f1536dfd061cff677030f2b",
+      "unchanged": true
+    },
+    {
+      "file": "2025.6.29/附件图表/01_舰机侦巡数量曲线图.png",
+      "original_sha256": "e7b3118aedb91fad7281a5778eab9b7ae5d4dd5ad399c927103e31073294d232",
+      "final_sha256": "e7b3118aedb91fad7281a5778eab9b7ae5d4dd5ad399c927103e31073294d232",
+      "unchanged": true
+    },
+    {
+      "file": "2025.6.29/附件图表/02_中国主要机舰活动示意图.png",
+      "original_sha256": "032e5bba2f3c8f928776522b02b0d8e8757fdaff273fae0feeaf1789360867b8",
+      "final_sha256": "032e5bba2f3c8f928776522b02b0d8e8757fdaff273fae0feeaf1789360867b8",
+      "unchanged": true
+    },
+    {
+      "file": "2025.6.29/附件图表/03_美国主要机舰活动示意图.png",
+      "original_sha256": "23cac19a9afbd471c38f84ffb03156cbe8892485e492887e894ebdfb43490a02",
+      "final_sha256": "23cac19a9afbd471c38f84ffb03156cbe8892485e492887e894ebdfb43490a02",
+      "unchanged": true
+    },
+    {
+      "file": "2025.6.29/附件图表/04_其他国家主要机舰活动示意图.png",
+      "original_sha256": "9f5969514d08ac459c0be53eb2cb4b299442f7c68083957760763592982dd478",
+      "final_sha256": "9f5969514d08ac459c0be53eb2cb4b299442f7c68083957760763592982dd478",
+      "unchanged": true
+    },
+    {
+      "file": "2025.6.9/2025.6.9日报.docx",
+      "original_sha256": "1c725cf3e30e65e892f1bc6f35593b75fc281ddf7e6229a579132eb609db27fb",
+      "final_sha256": "401b371e7126d7fbce45fa73cf64bbb2cf2ceeadb9ce001d057e120a35cfb7d8",
+      "unchanged": false
+    },
+    {
+      "file": "2025.6.9/2025.6.9机舰活动明细.xlsx",
+      "original_sha256": "e33b07932033ee50c4812c0b73c2d922c95a842ca4d7885e0a1d24ebce3c7ac3",
+      "final_sha256": "e33b07932033ee50c4812c0b73c2d922c95a842ca4d7885e0a1d24ebce3c7ac3",
+      "unchanged": true
+    },
+    {
+      "file": "2025.6.9/附件图表/01_舰机侦巡数量曲线图.png",
+      "original_sha256": "96cbfa367057ddfb8c528b1bb1253eb4a9dc7e2e436090425a0392e78c79882b",
+      "final_sha256": "96cbfa367057ddfb8c528b1bb1253eb4a9dc7e2e436090425a0392e78c79882b",
+      "unchanged": true
+    },
+    {
+      "file": "2025.6.9/附件图表/02_中国主要机舰活动示意图.png",
+      "original_sha256": "c0c846d15d8985acbe91d1bbe304ef6fff08543d75fd8ceecef376f2a4dd1a66",
+      "final_sha256": "c0c846d15d8985acbe91d1bbe304ef6fff08543d75fd8ceecef376f2a4dd1a66",
+      "unchanged": true
+    },
+    {
+      "file": "2025.6.9/附件图表/03_美国主要机舰活动示意图.png",
+      "original_sha256": "894bad510816f84539c9e552857919ecfc9df69333106aa4fa553b124835ac37",
+      "final_sha256": "894bad510816f84539c9e552857919ecfc9df69333106aa4fa553b124835ac37",
+      "unchanged": true
+    },
+    {
+      "file": "2025.6.9/附件图表/04_其他国家主要机舰活动示意图.png",
+      "original_sha256": "ee2b7c7b30a931832f22769ba544a2ee910b5a1e188045215a12c9e24168a8e6",
+      "final_sha256": "ee2b7c7b30a931832f22769ba544a2ee910b5a1e188045215a12c9e24168a8e6",
+      "unchanged": true
+    },
+    {
+      "file": "2025.7.17/2025.7.17日报.docx",
+      "original_sha256": "153299dca16e1583bd712703d72c667e495fd7e6893147ee0d599df9596f464b",
+      "final_sha256": "04a198db72e3b8e24452f30de8a09e4fb97aa1ac264a0e36d70f3230c3571b20",
+      "unchanged": false
+    },
+    {
+      "file": "2025.7.17/2025.7.17机舰活动明细.xlsx",
+      "original_sha256": "99bcb17374a1b8a10daa70deb2bd12c91a590009400ffc8584b869a2e8e52439",
+      "final_sha256": "99bcb17374a1b8a10daa70deb2bd12c91a590009400ffc8584b869a2e8e52439",
+      "unchanged": true
+    },
+    {
+      "file": "2025.7.17/附件图表/01_舰机侦巡数量曲线图.png",
+      "original_sha256": "9c88761df2aef05ea5e1c8ea4ec9edfb26436a6723fc6802ab877dab3b7e90d9",
+      "final_sha256": "9c88761df2aef05ea5e1c8ea4ec9edfb26436a6723fc6802ab877dab3b7e90d9",
+      "unchanged": true
+    },
+    {
+      "file": "2025.7.17/附件图表/02_中国主要机舰活动示意图.png",
+      "original_sha256": "406eeb511918d4cc952fa7523474325478c56a147c0fa5caec9e0f1d6d18a436",
+      "final_sha256": "406eeb511918d4cc952fa7523474325478c56a147c0fa5caec9e0f1d6d18a436",
+      "unchanged": true
+    },
+    {
+      "file": "2025.7.17/附件图表/03_美国主要机舰活动示意图.png",
+      "original_sha256": "bdcb3289588a67ca10ed2642c6a42a51aac6c2d51b512ca2b143b309014f0868",
+      "final_sha256": "bdcb3289588a67ca10ed2642c6a42a51aac6c2d51b512ca2b143b309014f0868",
+      "unchanged": true
+    },
+    {
+      "file": "2025.7.17/附件图表/04_其他国家主要机舰活动示意图.png",
+      "original_sha256": "f31c2f83d8e1a28d17a85ed431abc042e24495b2c7396b3a837158e7cae0f0d5",
+      "final_sha256": "f31c2f83d8e1a28d17a85ed431abc042e24495b2c7396b3a837158e7cae0f0d5",
+      "unchanged": true
+    },
+    {
+      "file": "2025.7.9/2025.7.9日报.docx",
+      "original_sha256": "bafe959c03e68ddd9cda8f84a3bf3f2dbb0c6e25430b2f94e3b2796972e72bf6",
+      "final_sha256": "7b4320759d22adc42b08ad7a5eeb5bcec86699f3a45f22638918805665f81c0b",
+      "unchanged": false
+    },
+    {
+      "file": "2025.7.9/2025.7.9机舰活动明细.xlsx",
+      "original_sha256": "8491af3df2d9dc3ffa97df2eebf0635907e5b136cd30035baada2fa049426a98",
+      "final_sha256": "8491af3df2d9dc3ffa97df2eebf0635907e5b136cd30035baada2fa049426a98",
+      "unchanged": true
+    },
+    {
+      "file": "2025.7.9/附件图表/01_舰机侦巡数量曲线图.png",
+      "original_sha256": "8ccd6d3d179f1391c2f8fe81fa0f9d8ce0115cfbfc6cefafa19bcac64ea0197b",
+      "final_sha256": "8ccd6d3d179f1391c2f8fe81fa0f9d8ce0115cfbfc6cefafa19bcac64ea0197b",
+      "unchanged": true
+    },
+    {
+      "file": "2025.7.9/附件图表/02_中国主要机舰活动示意图.png",
+      "original_sha256": "ab65bbf4439df36fb2e9e6ea494d1a471977af4fb77639f9ba2cbf3a209962df",
+      "final_sha256": "ab65bbf4439df36fb2e9e6ea494d1a471977af4fb77639f9ba2cbf3a209962df",
+      "unchanged": true
+    },
+    {
+      "file": "2025.7.9/附件图表/03_美国主要机舰活动示意图.png",
+      "original_sha256": "5003943881c3e9f55f6580c0dff928f5709da7d5196cfc53ee600d968fba9538",
+      "final_sha256": "5003943881c3e9f55f6580c0dff928f5709da7d5196cfc53ee600d968fba9538",
+      "unchanged": true
+    },
+    {
+      "file": "2025.7.9/附件图表/04_其他国家主要机舰活动示意图.png",
+      "original_sha256": "ea10d8ba31ef4f2f032be12d7c42d95e8ae537e744f05575abe2e4329f95164f",
+      "final_sha256": "ea10d8ba31ef4f2f032be12d7c42d95e8ae537e744f05575abe2e4329f95164f",
+      "unchanged": true
+    }
+  ],
+  "source_v10_sha256": "f5c9a0f551962b3e8b6acaad2e24eba780ea654f9d73a267cddb3bb19142eb52",
+  "package": "E:\\华容道和数独\\提交结果\\V19_最终提交版.zip",
+  "package_sha256": "af4cece3f996e219565e5575c606ea3ab39b5ce221c210735bd629dd206394b1",
+  "bytes": 9433079,
+  "seconds": 7.934,
+  "official_score": null,
+  "training_performed": false,
+  "tests": {
+    "count": 27,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 0.124,
+    "log": "E:\\华容道和数独\\提交结果\\V19_最终工作区\\artifacts\\tests_final.log"
+  },
+  "raw_engine_run_seconds": 166.493,
+  "source_audit_excluded_links": 92,
+  "input_source_hashes": {
+    "engine2.py": "cec125a622fc81eb9052578c11557826f1e69605976c24ac40e5c9e83f8e9b62",
+    "build_v10.py": "b61b7149acf4810b0d0f4bc8e3a7047dd2282c73917614f60f81db85ab6e019d"
+  },
+  "final_code_sha256": "e71f8d8b865c60bc126792a04eb182d1d6f4cfc601c7eaf81ede900dc5a0e54c",
+  "source_archive": {
+    "path": "E:\\华容道和数独\\提交结果\\V19_复现源码.zip",
+    "bytes": 20131197,
+    "sha256": "6ba80abd3d13afa5aa922fdb56671735bc223151050bfea86dc15db27622e3b4",
+    "extracted_tests": {
+      "count": 27,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 0.11,
+      "log": "E:\\华容道和数独\\提交结果\\V19_源码验收\\source_archive_tests.log"
+    },
+    "verification_note": "首次启动早于解包结束，未发现测试目录；解包完成后重启，27项完整测试全部通过。"
+  },
+  "river_originals_unchanged": {
+    "V10_三源精准核验版.zip": "f5c9a0f551962b3e8b6acaad2e24eba780ea654f9d73a267cddb3bb19142eb52",
+    "V5B_覆盖扩展版.zip": "5ac6338c6e44c4ad2210346c75c230b8066ab3db9c7159728ed21d597bd436fc"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "rules_file": "E:/RIVER/赛题.docx",
+  "package": "E:\\华容道和数独\\提交结果\\V19_最终提交版.zip",
+  "bytes": 9433079,
+  "sha256": "af4cece3f996e219565e5575c606ea3ab39b5ce221c210735bd629dd206394b1",
+  "file_count": 48,
+  "nodes": [
+    {
+      "node": "2025.5.10",
+      "rows": 23,
+      "history_dates": 4,
+      "stages": 3,
+      "errors": []
+    },
+    {
+      "node": "2025.5.18",
+      "rows": 32,
+      "history_dates": 4,
+      "stages": 3,
+      "errors": []
+    },
+    {
+      "node": "2025.5.30",
+      "rows": 27,
+      "history_dates": 3,
+      "stages": 3,
+      "errors": []
+    },
+    {
+      "node": "2025.6.9",
+      "rows": 25,
+      "history_dates": 3,
+      "stages": 3,
+      "errors": []
+    },
+    {
+      "node": "2025.6.17",
+      "rows": 29,
+      "history_dates": 3,
+      "stages": 3,
+      "errors": []
+    },
+    {
+      "node": "2025.6.29",
+      "rows": 25,
+      "history_dates": 3,
+      "stages": 3,
+      "errors": []
+    },
+    {
+      "node": "2025.7.9",
+      "rows": 24,
+      "history_dates": 5,
+      "stages": 3,
+      "errors": []
+    },
+    {
+      "node": "2025.7.17",
+      "rows": 27,
+      "history_dates": 4,
+      "stages": 2,
+      "errors": []
+    }
+  ],
+  "format_and_analysis_structure_valid": true,
+  "errors": [],
+  "official_score": null,
+  "all_facts_proven_true": false,
+  "zip_root_policy": "沿用平台已成功评测的V10日期根目录结构"
+}

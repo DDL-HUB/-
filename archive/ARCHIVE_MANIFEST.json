@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "project": "华容道和数独目录中的多源信息融合与日报生成赛题",
+  "selected_versions": [
+    "v5b",
+    "v19",
+    "v20"
+  ],
+  "raw_data_files": 8080,
+  "raw_data_days": 80,
+  "raw_data_extension_counts": {
+    ".txt": 8000,
+    ".xlsx": 80
+  },
+  "submissions": [
+    {
+      "version": "v5b",
+      "files": 48,
+      "docx": 8,
+      "xlsx": 8,
+      "png": 32
+    },
+    {
+      "version": "v19",
+      "files": 48,
+      "docx": 8,
+      "xlsx": 8,
+      "png": 32
+    },
+    {
+      "version": "v20",
+      "files": 48,
+      "docx": 8,
+      "xlsx": 8,
+      "png": 32
+    }
+  ],
+  "files": [
+    {
+      "path": "original/task.docx",
+      "bytes": 22177,
+      "sha256": "7de01beb7809d8c3c0e33ed555be2308bf05d85de52f1596ef69985b25f84c47"
+    },
+    {
+      "path": "original/preliminary-data.zip",
+      "bytes": 11125160,
+      "sha256": "49d785cd5bd235ad73fe71e97f6329ce13c7807c3d48b80ef432d11d47c4cec4"
+    },
+    {
+      "path": "original/reference-package.zip",
+      "bytes": 4673509,
+      "sha256": "7bf8fe9321d32f0535e213e5b3d050d17fe76d0bc8a7cdd3fd71be2595dbaeb8"
+    },
+    {
+      "path": "baselines/v10-original-submission.zip",
+      "bytes": 9420576,
+      "sha256": "f5c9a0f551962b3e8b6acaad2e24eba780ea654f9d73a267cddb3bb19142eb52"
+    },
+    {
+      "path": "baselines/v11-original-submission.zip",
+      "bytes": 9435934,
+      "sha256": "c35d5eff8214a4f51c5439ae6387d61ca0b7b0d054a6a1ba6e2662e799d9a5de"
+    },
+    {
+      "path": "versions/v5b/submission.zip",
+      "bytes": 9828160,
+      "sha256": "5ac6338c6e44c4ad2210346c75c230b8066ab3db9c7159728ed21d597bd436fc"
+    },
+    {
+      "path": "versions/v5b/source-original.zip",
+      "bytes": 1086778,
+      "sha256": "9b90c89bf349fa6b88023e31f6ad15fb42e3f67fb4e7966d11d729c9ab1f50ff"
+    },
+    {
+      "path": "versions/v5b/diagnostics.json",
+      "bytes": 4815,
+      "sha256": "249b91f2d7547876395ec5928c23993d240d7d10b1ae390ef7c4f583879e83e5"
+    },
+    {
+      "path": "versions/v5b/review.md",
+      "bytes": 4551,
+      "sha256": "08c2e8658a9f86381295c62ee245a37c0e42fdae6b208ea0239a776fa046e978"
+    },
+    {
+      "path": "versions/v19/submission.zip",
+      "bytes": 9433079,
+      "sha256": "af4cece3f996e219565e5575c606ea3ab39b5ce221c210735bd629dd206394b1"
+    },
+    {
+      "path": "versions/v19/source-original.zip",
+      "bytes": 20131197,
+      "sha256": "6ba80abd3d13afa5aa922fdb56671735bc223151050bfea86dc15db27622e3b4"
+    },
+    {
+      "path": "versions/v19/README-original.md",
+      "bytes": 3632,
+      "sha256": "a4514566c7b3c83996ffa098e03b4088b6b5b2f7759f28ace6bf107fbf94cc36"
+    },
+    {
+      "path": "versions/v19/code-review.md",
+      "bytes": 12150,
+      "sha256": "ee5948d3757476d6c1079bbd87d8f0e6357d45cc692f6778766b63e6a0a27c4b"
+    },
+    {
+      "path": "versions/v19/verification.json",
+      "bytes": 19897,
+      "sha256": "a975454b1dfa3d373ed8775697c4675596786d82bdd3a4bd4946a4ab126d28f6"
+    },
+    {
+      "path": "versions/v19/task-recheck.json",
+      "bytes": 1502,
+      "sha256": "eb7f64de1626d81d5042ac4baded5dcd1ade4ef9151277044e854e7f212f479e"
+    },
+    {
+      "path": "versions/v20/submission.zip",
+      "bytes": 9435054,
+      "sha256": "3a8cdfa194fd4cb3075821b67612e323c265ea853cdb06252b3d1a6d5a19d30f"
+    },
+    {
+      "path": "versions/v20/README-original.md",
+      "bytes": 1508,
+      "sha256": "8cfe022c56b9b3b6677110566c1a939b97501f11a8845f5fdb049bb074e09505"
+    },
+    {
+      "path": "versions/v20/verification.json",
+      "bytes": 2065,
+      "sha256": "9dd7d63ca0a61b92523b3e4d29100de5a8b6bcc00b862bae801f2c12b1daea0d"
+    },
+    {
+      "path": "versions/v20/code-review.md",
+      "bytes": 4889,
+      "sha256": "10c929a1d2a3510a82006abf891303722c66dbaca042ffc01b5e89b409ba3339"
+    },
+    {
+      "path": "versions/v20/source/build_v20.py",
+      "bytes": 8625,
+      "sha256": "16d6d2c4b314eb64ae3f05b23a50fab9f05c2f065b1c26781caab1e11c78c344"
+    },
+    {
+      "path": "versions/v20/source/document_patch.py",
+      "bytes": 2600,
+      "sha256": "9a67d951476fe912d4afee17c0ade06140ac0b6e1afd6f658258d3603278d53d"
+    },
+    {
+      "path": "versions/v20/source/README.md",
+      "bytes": 1508,
+      "sha256": "8cfe022c56b9b3b6677110566c1a939b97501f11a8845f5fdb049bb074e09505"
+    },
+    {
+      "path": "versions/v20/source/tests/test_merge.py",
+      "bytes": 1354,
+      "sha256": "8a004046da8d271ce63231ffa82b6637cd73b179105281e8ba32f5d079955610"
+    }
+  ],
+  "repository": "DDL-HUB/-",
+  "multipart_files": [
+    {
+      "path": "versions/v19/source-original.zip",
+      "sha256": "6ba80abd3d13afa5aa922fdb56671735bc223151050bfea86dc15db27622e3b4",
+      "bytes": 20131197,
+      "parts": [
+        {
+          "path": "versions/v19/source-original.zip.part1",
+          "sha256": "dc563c38092c4bf9fe968aafe655cb5b8412d10c6c67624f1384866217dc2f47",
+          "bytes": 10485760
+        },
+        {
+          "path": "versions/v19/source-original.zip.part2",
+          "sha256": "8f7f71825fa5eb4042c38c8a745e5a15651768821860a8594f6cf6b2bdfbcde4",
+          "bytes": 9645437
+        }
+      ]
+    }
+  ]
+}
